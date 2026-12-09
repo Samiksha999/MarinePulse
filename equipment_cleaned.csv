@@ -1,0 +1,16 @@
+equipment_id,equipment_name,equipment_type,location,installation_date,last_maintenance_date,operating_hours,failure_count,energy_consumption_kwh,status
+EQ001,Main Transformer,Transformer,Mumbai,2021-04-12,2026-10-15,18500,2,12500,Operational
+EQ002,Diesel Generator,Generator,Pune,2020-08-20,2026-09-10,22000,4,15800,Operational
+EQ003,Power Distribution Panel,Panel,Chennai,2022-01-15,2026-11-01,12000,1,7200,Operational
+EQ004,Industrial Motor,Motor,Mumbai,2019-06-10,2026-07-18,28000,6,19400,Maintenance
+EQ005,Circuit Breaker,Breaker,Pune,2023-03-22,2026-10-25,8500,0,3100,Operational
+EQ006,Control Transformer,Transformer,Delhi,2021-11-05,2026-08-12,16500,3,9800,Operational
+EQ007,Backup Generator,Generator,Mumbai,2020-02-14,2026-09-20,24000,5,17200,Maintenance
+EQ008,Electric Motor,Motor,Chennai,2022-07-30,2026-11-10,11000,1,6800,Operational
+EQ009,Distribution Panel,Panel,Delhi,2023-05-17,2026-10-05,9200,0,4500,Operational
+EQ010,Power Transformer,Transformer,Pune,2018-09-25,2026-06-15,32000,8,21500,Maintenance
+EQ011,Industrial Generator,Generator,Chennai,2021-12-08,2026-09-28,19500,3,14200,Operational
+EQ012,Electric Motor,Motor,Mumbai,2024-01-19,2026-11-15,6500,0,3900,Operational
+EQ013,Circuit Breaker,Breaker,Delhi,2022-04-11,2026-08-30,13500,2,5100,Operational
+EQ014,Control Panel,Panel,Pune,2020-10-03,2026-07-22,26000,5,11800,Maintenance
+EQ015,Backup Transformer,Transformer,Chennai,2023-08-16,2026-10-18,7800,1,6200,Operational
